@@ -1,6 +1,6 @@
 ## DWT/IDWT Example
 
-| **[Latest Version Of Code Here](https://code.google.com/p/wavelib/source/browse/test/dwttest.c)** |
+| **[Latest Version Of Code Here](https://github.com/rafat/wavelib/blob/master/test/dwttest.c)** |
 |:--------------------------------------------------------------------------------------------------|
 
 ```
