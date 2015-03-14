@@ -20,10 +20,10 @@ https://sourceforge.net/projects/wavelib/files/
 **MODWT/IMODWT** Maximal Overlap Discrete Wavelet Transform is another undecimated transform. It is implemented for signals of any length but only orthogonal wavelets (Daubechies, Symlets and Coiflets) can be deployed. This implementation is based on the method laid out in "Wavelet Methods For Wavelet Analysis" by Donald Percival and Andrew Walden.
 
 
-|**[Usage](https://code.google.com/p/wavelib/wiki/Usage)**| How to integrate wavelib in your code|
+|**[Usage](https://github.com/rafat/wavelib/wiki/Usage)**| How to integrate wavelib in your code|
 |:--------------------------------------------------------|:-------------------------------------|
-|**[wave object](https://code.google.com/p/wavelib/wiki/wave)**| Wavelet Object, Parameters and Functions|
-|**[wt object](https://code.google.com/p/wavelib/wiki/wt)**| Wavelet Transform Object, Parameters and Functions|
-|**[DWT Example Code](https://code.google.com/p/wavelib/wiki/dwtex)**| 1D DWT/IDWT Demo Code                |
-|**[SWT Example Code](https://code.google.com/p/wavelib/wiki/swtex)**| 1D SWT/ISWT Demo Code                |
-|**[MODWT Example Code](https://code.google.com/p/wavelib/wiki/modwtex)**| 1D MODWT/IMODWT Demo Code            |
+|**[wave object](https://github.com/rafat/wavelib/wiki/wave-object)**| Wavelet Object, Parameters and Functions|
+|**[wt object](https://github.com/rafat/wavelib/wiki/wt-object)**| Wavelet Transform Object, Parameters and Functions|
+|**[DWT Example Code](https://github.com/rafat/wavelib/wiki/DWT-Example-Code)**| 1D DWT/IDWT Demo Code                |
+|**[SWT Example Code](https://github.com/rafat/wavelib/wiki/SWT-Example-Code)**| 1D SWT/ISWT Demo Code                |
+|**[MODWT Example Code](https://github.com/rafat/wavelib/wiki/MODWT-Example-Code)**| 1D MODWT/IMODWT Demo Code            |
