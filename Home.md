@@ -19,6 +19,7 @@ https://sourceforge.net/projects/wavelib/files/
 
 **MODWT/IMODWT** Maximal Overlap Discrete Wavelet Transform is another undecimated transform. It is implemented for signals of any length but only orthogonal wavelets (Daubechies, Symlets and Coiflets) can be deployed. This implementation is based on the method laid out in "Wavelet Methods For Wavelet Analysis" by Donald Percival and Andrew Walden.
 
+[Online Demo of Wavelib Using Emscripten](rafat.github.io/wavelib)
 
 |**[Usage](https://github.com/rafat/wavelib/wiki/Usage)**| How to integrate wavelib in your code|
 |:--------------------------------------------------------|:-------------------------------------|
