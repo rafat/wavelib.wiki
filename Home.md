@@ -22,6 +22,7 @@ https://sourceforge.net/projects/wavelib/files/
 **Discrete Wavelet Packet Transform Methods Implemented**
 
 **WTREE** A Fully Decimated Wavelet Tree Decomposition. This is a highly redundant transform and retains all coefficients at each node. This is not recommended for compression and denoising applications.
+
 **DWPT/IDWPT** Is a derivative of WTREE method which retains coefficients based on entropy methods. This is a non-redundant transform and output length is of the same order as the input.
 
 [Online Demo of Wavelib Using Emscripten](http://rafat.github.io/wavelib)
