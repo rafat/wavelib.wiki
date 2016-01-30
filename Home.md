@@ -11,7 +11,7 @@ Or Download Zip File From Here
 https://sourceforge.net/projects/wavelib/files/
 ```
 
-**Methods Implemented**
+**Discrete Wavelet Transform Methods Implemented**
 
 **DWT/IDWT** A decimated Discrete Wavelet Transform implementation using implicit signal extension and up/downsampling so it is a fast implementation. A FFT based implementation is optional but will not be usually needed. Both periodic and symmetric options are available.
 
@@ -19,12 +19,21 @@ https://sourceforge.net/projects/wavelib/files/
 
 **MODWT/IMODWT** Maximal Overlap Discrete Wavelet Transform is another undecimated transform. It is implemented for signals of any length but only orthogonal wavelets (Daubechies, Symlets and Coiflets) can be deployed. This implementation is based on the method laid out in "Wavelet Methods For Wavelet Analysis" by Donald Percival and Andrew Walden.
 
+**Discrete Wavelet Packet Transform Methods Implemented**
+
+**WTREE** A Fully Decimated Wavelet Tree Decomposition. This is a highly redundant transform and retains all coefficients at each node. This is not recommended for compression and denoising applications.
+**DWPT/IDWPT** Is a derivative of WTREE method which retains coefficients based on entropy methods. This is a non-redundant transform and output length is of the same order as the input.
+
 [Online Demo of Wavelib Using Emscripten](http://rafat.github.io/wavelib)
 
 |**[Usage](https://github.com/rafat/wavelib/wiki/Usage)**| How to integrate wavelib in your code|
 |:--------------------------------------------------------|:-------------------------------------|
 |**[wave object](https://github.com/rafat/wavelib/wiki/wave-object)**| Wavelet Object, Parameters and Functions|
 |**[wt object](https://github.com/rafat/wavelib/wiki/wt-object)**| Wavelet Transform Object, Parameters and Functions|
+|**[wtree object](https://github.com/rafat/wavelib/wiki/wtree-object)**| Wavelet Tree Decomposition and Functions|
+|**[wpt object](https://github.com/rafat/wavelib/wiki/wpt-object)**| Wavelet Packet Transform Object, Parameters and Functions|
 |**[DWT Example Code](https://github.com/rafat/wavelib/wiki/DWT-Example-Code)**| 1D DWT/IDWT Demo Code                |
 |**[SWT Example Code](https://github.com/rafat/wavelib/wiki/SWT-Example-Code)**| 1D SWT/ISWT Demo Code                |
 |**[MODWT Example Code](https://github.com/rafat/wavelib/wiki/MODWT-Example-Code)**| 1D MODWT/IMODWT Demo Code            |
+|**[WTREE Example Code](https://github.com/rafat/wavelib/wiki/WTREE-Example-Code)**| WTREE Demo Code                |
+|**[DWPT Example Code](https://github.com/rafat/wavelib/wiki/DWPT-Example-Code)**| 1D DWPT/IDWPT Demo Code                |
