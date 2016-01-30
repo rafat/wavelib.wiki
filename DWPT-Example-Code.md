@@ -1,4 +1,4 @@
-## DWT/IDWT Example
+## DWPT/IDWPT Example
 
 | **[Latest Version Of Code Here](https://github.com/rafat/wavelib/blob/master/test/dwpttest.c)** |
 |:--------------------------------------------------------------------------------------------------|
