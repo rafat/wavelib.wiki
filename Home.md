@@ -8,7 +8,7 @@ git clone https://github.com/rafat/wavelib
 ```
 Or Download Zip File From Here
 ```
-https://sourceforge.net/projects/wavelib/files/
+https://github.com/rafat/wavelib/archive/master.zip
 ```
 
 **Discrete Wavelet Transform Methods Implemented**
