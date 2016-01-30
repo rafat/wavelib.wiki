@@ -53,7 +53,7 @@ double *output; // DWPT Output Vector of size outlength
 
 ![](https://lh3.googleusercontent.com/-3a-bwB6aPs4/VqwHYX0VlYI/AAAAAAAAAeM/qG9tSUOBrbs/s720-Ic42/dwpt.jpg)
 
-**DWPT Best Basis Search Algorithm
+### DWPT Best Basis Search Algorithm
 
 DWPT best basis search algorithm is an entropy based algorithm as described in 
 Ripples in Mathematics: The Discrete Wavelet Transform by Jensen and la Cour-Harbo, Springer Verlag, 2001. The program accepts four entropy options – shannon, threshold, norm and logenergy. These values can be set using setDWPTEntropy function and the default value is “shannon”. This selected entropy is used to calculate the cost function associated with every node and a best basis is selected based on the cost function. Unlike wtree, the wpt object retains only the selected nodes and is a non-redundant transform suitable for compression and denoising applications.
