@@ -43,6 +43,9 @@ If your folder is not on the path then you will have to export the path before e
 ```
 export LD_LIBRARY_PATH=/wavelibFOLDERLOCATION/
 ```
+** CMAKE **
+
+[Holger Nahrstaedt](https://github.com/holgern) has added cmake to the project. cmake will build the static library in the Bin folder along with a Boost based unit test binary (requires Boost Library).
 
 Some useful links.
 
