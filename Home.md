@@ -1,6 +1,7 @@
 # C Implementation of Discrete Wavelet Transform
 
-An ANSI C implementation of decimated and undecimated 1D Fast Discrete Wavelet Transforms.
+C Implementation of Discrete Wavelet Transform (DWT,SWT and MODWT), Continuous Wavelet transform (CWT) and Discrete Packet Transform ( Full Tree Decomposition and Best Basis DWPT).
+
 
 **Git Repository**
 ```
