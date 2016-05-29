@@ -30,7 +30,8 @@ https://github.com/rafat/wavelib/archive/master.zip
 |**[Usage](https://github.com/rafat/wavelib/wiki/Usage)**| How to integrate wavelib in your code|
 |:--------------------------------------------------------|:-------------------------------------|
 |**[wave object](https://github.com/rafat/wavelib/wiki/wave-object)**| Wavelet Object, Parameters and Functions|
-|**[wt object](https://github.com/rafat/wavelib/wiki/wt-object)**| Wavelet Transform Object, Parameters and Functions|
+|**[wt object](https://github.com/rafat/wavelib/wiki/wt-object)**| Discrete Wavelet Transform Object, Parameters and Functions|
+|**[cwt object](https://github.com/rafat/wavelib/wiki/cwt-object)**| Continuous Wavelet Transform Object, Parameters and Functions|
 |**[wtree object](https://github.com/rafat/wavelib/wiki/wtree-object)**| Wavelet Tree Decomposition and Functions|
 |**[wpt object](https://github.com/rafat/wavelib/wiki/wpt-object)**| Wavelet Packet Transform Object, Parameters and Functions|
 |**[DWT Example Code](https://github.com/rafat/wavelib/wiki/DWT-Example-Code)**| 1D DWT/IDWT Demo Code                |
@@ -38,3 +39,4 @@ https://github.com/rafat/wavelib/archive/master.zip
 |**[MODWT Example Code](https://github.com/rafat/wavelib/wiki/MODWT-Example-Code)**| 1D MODWT/IMODWT Demo Code            |
 |**[WTREE Example Code](https://github.com/rafat/wavelib/wiki/WTREE-Example-Code)**| WTREE Demo Code                |
 |**[DWPT Example Code](https://github.com/rafat/wavelib/wiki/DWPT-Example-Code)**| 1D DWPT/IDWPT Demo Code                |
+|**[CWT Example Code](https://github.com/rafat/wavelib/wiki/CWT-Example-Code)**| 1D CWT/ICWT Demo Code                |
