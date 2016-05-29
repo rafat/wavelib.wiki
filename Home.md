@@ -25,6 +25,11 @@ https://github.com/rafat/wavelib/archive/master.zip
 
 **DWPT/IDWPT** Is a derivative of WTREE method which retains coefficients based on entropy methods. This is a non-redundant transform and output length is of the same order as the input.
 
+
+**Continuous Wavelet Transform Method Implemented**
+
+**CWT/ICWT** C translation ( with some modifications) of Continuous Wavelet  Transform Software provided by C. Torrence and G. Compo, and is available at URL: http://atoc.colorado.edu/research/wavelets/'. A generalized Inverse Transform with approximate reconstruction is also added.
+
 [Online Demo of Wavelib Using Emscripten](http://rafat.github.io/wavelib)
 
 |**[Usage](https://github.com/rafat/wavelib/wiki/Usage)**| How to integrate wavelib in your code|
