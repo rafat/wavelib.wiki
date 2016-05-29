@@ -1,5 +1,11 @@
 ## How to integrate wavelib in your code
-WAVELIB code consisted of 6 C source files and their corresponding headers at the last count. You can directly use these files in your code by including "wavelib.h" header in your code. (Note - There are two wavelib.h files. One in the src folder and the other in the header folder. If you are using just the source files without building a library then ignore the header folder and the wavelib.h file in that folder. That file is to used only if you have created a separate library) . Just make sure that all 54 files are in the same folder and your program can "see" them. For example, something like
+
+```
+CMAKE Users : Holger Nahrstaedt (https://github.com/holgern) recently added cmake build system and unit testing to this project. The build of this project is now straight-forward if you are a cmake user. Fo example, on a *nix system a simple “cmake .” followed by “make” will build the wavelib library and the unit test executable in the Bin folder. If you don't use cmake then you may want to read the rest of this chapter.
+
+```
+
+WAVELIB code consisted of C source files and their corresponding headers. You can directly use these files in your code by including "wavelib.h" header in your code. (Note - There are two wavelib.h files. One in the src folder and the other in the header folder. If you are using just the source files without building a library then ignore the header folder and the wavelib.h file in that folder. That file is to used only if you have created a separate library) . Just make sure that all 54 files are in the same folder and your program can "see" them. For example, something like
 
 ```
 gcc -Wall -c *.c 
@@ -43,9 +49,6 @@ If your folder is not on the path then you will have to export the path before e
 ```
 export LD_LIBRARY_PATH=/wavelibFOLDERLOCATION/
 ```
-** CMAKE **
-
-[Holger Nahrstaedt](https://github.com/holgern) has added cmake to the project. cmake will build the static library in the Bin folder along with a Boost based unit test binary (requires Boost Library).
 
 Some useful links.
 
