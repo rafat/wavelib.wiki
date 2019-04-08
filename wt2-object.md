@@ -114,7 +114,7 @@ and "D" - Diagonal components
 rows - Number of Rows of the coefficients  
 cols - Number of Columns of the coefficients
 
-The size of coefficients vector is rows*cols. he function returns  a pointer that shouldn't be freed. Just free the wavecoeffs vector as has been explained above.
+The size of coefficients vector is rows*cols. The function returns  a pointer that shouldn't be freed. Just free the wavecoeffs vector as has been explained above.
 
 ### wt2 Functions
 
