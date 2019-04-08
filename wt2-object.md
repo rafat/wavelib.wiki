@@ -24,12 +24,18 @@ wt2_object wt2_init(wave,method,rows,cols,J);
 ### Wavelet Transform Execution
 
 ```
+
+double *wavecoeffs; // Initialize wavelet coefficients. The memory will be allocated when you call the forward //transform
+
 wavecoeffs=dwt2(wt, inp);// Discrete Wavelet Transform (Decimated)
 
 wavecoeffs=swt2(wt, inp);// Stationary Wavelet Transform (Undecimated)
 
 wavecoeffs=modwt2(wt, inp); // Maximal Overlap Discrete Wavelet Transform (Undecimated)
 
+// Don't call the forward transform without the output wavecoeffs as each call allocates a memory block for //coefficients
+
+free(wavecoeffs); // Free the wavecoeffs. You have to free the wavecoeffs each time FWT2 is called.
 
 // obj - wt object
 // inp - Input of dimensions rows*cols
