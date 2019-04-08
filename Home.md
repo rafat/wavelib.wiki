@@ -20,6 +20,16 @@ https://github.com/rafat/wavelib/archive/master.zip
 
 **MODWT/IMODWT** Maximal Overlap Discrete Wavelet Transform is another undecimated transform. It is implemented for signals of any length but only orthogonal wavelets (Daubechies, Symlets and Coiflets) can be deployed. This implementation is based on the method laid out in "Wavelet Methods For Wavelet Analysis" by Donald Percival and Andrew Walden.
 
+***2D Wavelet Transform Methods***
+
+_[Check the wt2 object page to learn how the memory is managed.](https://github.com/rafat/wavelib/wiki/wt2-object)_
+
+**DWT2/IDWT2** A decimated 2D Discrete Wavelet Transform implementation using implicit signal extension and up/downsampling so it is a fast implementation.
+
+**SWT2/ISWT2** Stationary Wavelet Transform. It works only for signal lengths that are multiples of 2^J where J is the number of decomposition levels. For signals of other lengths see MODWT2 implementation.
+
+**MODWT2/IMODWT2** Maximal Overlap Discrete Wavelet Transform is another undecimated transform. It is implemented for signals of any length but only orthogonal wavelets (Daubechies, Symlets and Coiflets) can be deployed. This implementation is based on the method laid out in "Wavelet Methods For Wavelet Analysis" by Donald Percival and Andrew Walden.
+
 **Discrete Wavelet Packet Transform Methods Implemented**
 
 **WTREE** A Fully Decimated Wavelet Tree Decomposition. This is a highly redundant transform and retains all coefficients at each node. This is not recommended for compression and denoising applications.
