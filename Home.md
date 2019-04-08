@@ -40,7 +40,7 @@ https://github.com/rafat/wavelib/archive/master.zip
 |**[cwt object](https://github.com/rafat/wavelib/wiki/cwt-object)**| Continuous Wavelet Transform Object, Parameters and Functions|
 |**[wtree object](https://github.com/rafat/wavelib/wiki/wtree-object)**| Wavelet Tree Decomposition and Functions|
 |**[wpt object](https://github.com/rafat/wavelib/wiki/wpt-object)**| Wavelet Packet Transform Object, Parameters and Functions|
-|**[wt2 object](https://github.com/rafat/wavelib/wiki/wt-object)**| 2D Discrete Wavelet Transform Object, Parameters and Functions|
+|**[wt2 object](https://github.com/rafat/wavelib/wiki/wt2-object)**| 2D Discrete Wavelet Transform Object, Parameters and Functions|
 |**[DWT Example Code](https://github.com/rafat/wavelib/wiki/DWT-Example-Code)**| 1D DWT/IDWT Demo Code                |
 |**[SWT Example Code](https://github.com/rafat/wavelib/wiki/SWT-Example-Code)**| 1D SWT/ISWT Demo Code                |
 |**[MODWT Example Code](https://github.com/rafat/wavelib/wiki/MODWT-Example-Code)**| 1D MODWT/IMODWT Demo Code            |
