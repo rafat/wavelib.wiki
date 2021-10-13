@@ -3,7 +3,7 @@
 | **[Latest Version Of Code Here](https://github.com/rafat/wavelib/blob/master/test/swttest.c)** |
 |:--------------------------------------------------------------------------------------------------|
 
-```
+```c++
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
